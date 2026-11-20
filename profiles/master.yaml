@@ -1,0 +1,11 @@
+# Complete content bank for review and tailoring; not a submission resume.
+# Omitting sections and entries includes all content in source order.
+# The build allows this profile to run past two pages.
+headline: Software Engineer | Master Career Record
+# When the bank holds two wordings of one bullet, name every bullet except the
+# extra variant so the master prints one copy.
+highlights:
+  acme-senior:
+  - acme-senior-h1
+  - acme-senior-h2
+  - acme-senior-h3

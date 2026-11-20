@@ -1,0 +1,22 @@
+headline: Backend Engineer | Python & AWS
+summary: Backend engineer who builds production Python APIs and event-driven pipelines on AWS, and
+  mentors the engineers around them.
+sections:
+- summary
+- experience
+- skills
+- education
+entries:
+  experience:
+  - acme-senior
+  - globex-engineer
+  skills:
+  - languages
+  - cloud
+highlights:
+  acme-senior:
+  - acme-senior-h1
+  - acme-senior-h2
+  - acme-senior-h3
+  globex-engineer:
+  - globex-engineer-h1

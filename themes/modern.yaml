@@ -1,0 +1,28 @@
+design:
+  theme: moderncv
+  page:
+    size: us-letter
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.6in
+    right_margin: 0.6in
+    show_footer: true
+    show_top_note: false
+  typography:
+    alignment: left
+    line_spacing: 0.45em
+    font_size:
+      body: 10.5pt
+      connections: 9.5pt
+  header:
+    space_below_name: 0.3cm
+    space_below_headline: 0.3cm
+    space_below_connections: 0.3cm
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.2cm
+  sections:
+    space_between_regular_entries: 0.25cm
+  entries:
+    date_and_location_width: 2.7cm
+    allow_page_break: true

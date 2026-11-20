@@ -1,0 +1,18 @@
+# General-purpose resume. Selects and orders content from content.yaml by _id.
+# SAMPLE: rewrite for your own content.
+sections:
+- summary
+- experience
+- projects
+- skills
+- education
+- certifications
+entries:
+  experience:
+  - acme-senior
+  - globex-engineer
+highlights:
+  acme-senior:
+  - acme-senior-h1
+  - acme-senior-h2
+  - acme-senior-h3

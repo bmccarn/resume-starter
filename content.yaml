@@ -1,0 +1,93 @@
+# Career content bank: the one place career facts live.
+# SAMPLE DATA: Jordan Sample is fictional. Replace everything below with your own facts.
+# On section entries, keys that start with an underscore (_id, _sources, _notes) are editorial metadata.
+# build.py strips them before rendering, so they never appear in a PDF.
+cv:
+  name: Jordan Sample
+  headline: Software Engineer | Backend & Cloud
+  location: Springfield, USA
+  email: jordan@example.com
+  website: https://example.com
+  social_networks:
+  - network: LinkedIn
+    username: jordan-sample
+  - network: GitHub
+    username: jordan-sample
+  sections:
+    summary:
+    - Backend engineer who builds and runs production APIs and data pipelines. Five years of Python and
+      AWS work, from first design through on-call support.
+    experience:
+    - _id: acme-senior
+      _sources:
+      - resume-2025-pdf
+      company: Acme Corp
+      position: Senior Software Engineer
+      location: Remote
+      start_date: 2023-04
+      end_date: present
+      summary: >-
+        Own the order-processing services for a retail platform, from design through production support.
+      highlights:
+      - _id: acme-senior-h1
+        text: >-
+          Rebuilt the order-intake API in Python and FastAPI; cut p95 latency from 900 ms to 250 ms.
+      - _id: acme-senior-h2
+        text: >-
+          Moved nightly batch jobs to an event-driven pipeline on AWS Lambda and SQS.
+      - _id: acme-senior-h3
+        text: >-
+          Mentor three engineers and run the team's design reviews.
+      # A second wording of h1 for a shorter resume. Profiles pick one variant by ID.
+      - _id: acme-senior-h4
+        text: >-
+          Rebuilt the order-intake API; cut p95 latency by 70%.
+    - _id: globex-engineer
+      _sources:
+      - resume-2025-pdf
+      company: Globex
+      position: Software Engineer
+      location: Springfield, USA
+      start_date: 2020-06
+      end_date: 2023-03
+      highlights:
+      - _id: globex-engineer-h1
+        text: >-
+          Built internal billing reports in Python and PostgreSQL used by the finance team each month.
+      - _id: globex-engineer-h2
+        text: >-
+          Wrote the team's first CI pipeline in GitHub Actions.
+    projects:
+    - _id: sample-cli
+      _sources:
+      - portfolio-site
+      name: '[sample-cli](https://github.com/jordan-sample/sample-cli)'
+      highlights:
+      - _id: sample-cli-h1
+        text: >-
+          Open-source command-line tool for syncing notes between devices; written in Go.
+    skills:
+    - _id: languages
+      _sources:
+      - resume-2025-pdf
+      label: Languages
+      details: Python, Go, SQL, TypeScript
+    - _id: cloud
+      _sources:
+      - resume-2025-pdf
+      label: Cloud & delivery
+      details: AWS Lambda, SQS, DynamoDB, Terraform, Docker, GitHub Actions
+    education:
+    - _id: state-bs
+      _sources:
+      - resume-2025-pdf
+      institution: Springfield State University
+      area: Computer Science
+      degree: B.S.
+      date: 2020-05
+    certifications:
+    - _id: aws-cert
+      _sources:
+      - resume-2025-pdf
+      label: AWS
+      details: Certified Developer - Associate
